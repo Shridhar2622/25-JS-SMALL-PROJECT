@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="/src/output.css" rel="stylesheet">
+</head>
+
+<body>
+  <div class="main">
+    <div id="left">
+      <div id="hex">#12345</div>
+      <button id="generate" onclick="hex()">Generate Hex Color</button>
+      <button>Copy to clipboard</button>
+    </div>
+    <div id="right">
+       <div id="rgb">rgb(256,256,256)</div>
+       <span>Red</span>
+       <input id="red" type="range"  min="0" max="256" value="256">
+       <span>Green</span>
+       <input id="green" type="range"  min="0" max="256" value="12">
+       <span>Blue</span>
+       <input id="blue" type="range" min="0" max="256" value="12" >
+      <button id="generatergb" onclick="rgbG()">Create RGB Color</button>
+      <button>Copy to clipboard</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>

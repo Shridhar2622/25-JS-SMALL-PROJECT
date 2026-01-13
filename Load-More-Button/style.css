@@ -1,0 +1,53 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.main{
+  width: auto;
+  height: auto;
+  flex-direction: column;
+  display: flex;
+  justify-content: center;
+  gap: 1%;
+  align-items: center;
+  
+}
+.products
+{
+  width: auto;
+  height: auto;
+  display: flex;
+  justify-content: center;
+  gap: 1%;
+  flex-wrap: wrap;
+  gap: 12px;
+  border: black solid 2px;
+
+}
+.products img
+{
+  width: 300px;
+  height: 250px;
+  margin-left: 12px;
+  margin-top: 12px;
+  
+}
+.productWrapper
+{
+  border: black solid 2px;
+  width: 400px;
+  height: 500px;
+  padding: 5px 5px 5px 5px;
+}
+
+
+button{
+  width: 120px;
+  height: 50px;
+  background-color: royalblue;
+  color: white;
+  font-size: 16px;
+  border: none;
+
+}
